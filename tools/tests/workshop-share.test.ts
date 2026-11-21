@@ -111,7 +111,7 @@ test('分享卡片：完整绘制作品、标题、星星与号召语', () => {
     const ctx = new FakeCtx();
     drawShareCard(ctx, { art: renderArt('shiba'), title: '柴犬笑脸', subtitle: '每日挑战', stars: 3, lines: ['用时 00:42', '18 步完成'], footer: '来试试！' });
     assert.ok(ctx.rects > 300, `rects=${ctx.rects}`);
-    for (const t of ['像素搭子', '柴犬笑脸', '用时 00:42', '来试试！']) assert.ok(ctx.texts.includes(t), t);
+    for (const t of ['像素搭子拼图', '柴犬笑脸', '用时 00:42', '来试试！']) assert.ok(ctx.texts.includes(t), t);
 });
 
 test('微信分享：用离屏 2D Canvas 生成分享图并作为 imageUrl 传给 shareAppMessage', async () => {

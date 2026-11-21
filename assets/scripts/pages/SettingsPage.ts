@@ -120,7 +120,7 @@ export class SettingsPage extends BasePage {
 
         const aboutH = Math.min(520, y - (-L.h / 2 + L.safeBottom + 20));
         const about = panel(this.root, W, aboutH, { fill: P.cream2, border: P.cream3, step: Theme.px, shadow: undefined }, 0, y - aboutH / 2);
-        label(about, '关于《像素搭子》', Theme.font.body, { bold: true, align: 'left' }).node.setPosition(-W / 2 + 28, aboutH / 2 - 40);
+        label(about, '关于《像素搭子拼图》', Theme.font.body, { bold: true, align: 'left' }).node.setPosition(-W / 2 + 28, aboutH / 2 - 40);
         this.infoLabel = label(about, '', Theme.font.tiny, { color: P.ink2, width: W - 56, wrap: true, align: 'left', lineHeight: 1.55 });
         this.infoLabel.node.getComponent(UITransform)!.setAnchorPoint(0, 1);
         this.infoLabel.node.setPosition(-W / 2 + 28, aboutH / 2 - 72);

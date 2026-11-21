@@ -62,7 +62,7 @@ export function showLevelUp(level: number, title: string | null, onClose?: () =>
             gm.share.shareCardOf('levelup', {
                 artId: art ? art.id : 'cat_orange', title: `升到 Lv.${level}`, subtitle: gm.progress.title(), stars: 0,
                 lines: [`收藏 ${gm.collection.overall().collected}/${gm.collection.overall().total}`, `成就 ${gm.progress.achievementsView().filter((a) => a.unlocked).length}/${gm.progress.achievementsView().length}`],
-                footer: '一起来拼像素画吧！', text: `我在《像素搭子》升到了 Lv.${level}「${gm.progress.title()}」`,
+                footer: '一起来拼像素画吧！', text: `我在《像素搭子拼图》升到了 Lv.${level}「${gm.progress.title()}」`,
             }).then((r) => sm.toast(r.message));
         },
     }, 0, -h / 2 + 150);
@@ -126,7 +126,7 @@ export function showWeeklyComplete(onClose?: () => void): void {
         onClick: () => {
             gm.share.shareCardOf('weekly', {
                 artId: wv.challenge.theme.cover, title: `${wv.challenge.theme.name}周挑战`, subtitle: wv.challenge.weekKey, stars: 3,
-                lines: ['本周挑战全部完成', `累计 ${wv.history.length} 周`], footer: '你也来试试！', text: `我完成了《像素搭子》本周「${wv.challenge.theme.name}」挑战`,
+                lines: ['本周挑战全部完成', `累计 ${wv.history.length} 周`], footer: '你也来试试！', text: `我完成了《像素搭子拼图》本周「${wv.challenge.theme.name}」挑战`,
             }).then((r) => sm.toast(r.message));
         },
     }, 0, -h / 2 + 50);

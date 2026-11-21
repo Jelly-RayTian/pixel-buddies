@@ -230,7 +230,7 @@ export class GoalsPage extends BasePage {
             w: w - 100, h: 84, text: '分享成就', style: 'butter', icon: gm.textures.icon('share', P.ink),
             onClick: () => gm.share.shareCardOf('achievement', {
                 artId: (gm.collection.latestUnlocked() || { id: 'cat_orange' }).id, title: a.def.title, subtitle: '成就解锁', stars: 3,
-                lines: [a.def.desc, `Lv.${gm.progress.level().level} ${gm.progress.title()}`], footer: '你也来试试！', text: `我在《像素搭子》解锁了成就「${a.def.title}」`,
+                lines: [a.def.desc, `Lv.${gm.progress.level().level} ${gm.progress.title()}`], footer: '你也来试试！', text: `我在《像素搭子拼图》解锁了成就「${a.def.title}」`,
             }).then((r) => sm.toast(r.message)),
         }, 0, -h / 2 + 150);
         button(card, { w: w - 100, h: 76, text: '关闭', style: 'secondary', onClick: () => sm.closeModal() }, 0, -h / 2 + 50);

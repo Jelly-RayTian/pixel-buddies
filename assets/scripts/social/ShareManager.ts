@@ -19,7 +19,7 @@ export class ShareManager {
 
     /** 注册右上角菜单的默认分享内容（不带挑战数据） */
     registerPassiveShare(): void {
-        this.platform.setPassiveShare(() => ({ title: '来《像素搭子》拼一张治愈的像素画吧！', query: 'from=menu' }));
+        this.platform.setPassiveShare(() => ({ title: '来《像素搭子拼图》拼一张治愈的像素画吧！', query: 'from=menu' }));
     }
 
     /** 生成分享卡片图（平台不支持时返回 undefined，使用平台默认分享图） */
@@ -49,9 +49,9 @@ export class ShareManager {
         return this.platform.share({
             title,
             imageUrl,
-            desc: '像素搭子 · 好友挑战',
+            desc: '像素搭子拼图 · 好友挑战',
             query: this.challenges.buildShareQuery(d),
-            fallbackText: `${title}\n挑战码：${code}\n打开《像素搭子》→ 好友挑战 → 输入挑战码`,
+            fallbackText: `${title}\n挑战码：${code}\n打开《像素搭子拼图》→ 好友挑战 → 输入挑战码`,
         });
     }
 
@@ -71,9 +71,9 @@ export class ShareManager {
         return this.platform.share({
             title,
             imageUrl,
-            desc: '像素搭子 · 每日挑战',
+            desc: '像素搭子拼图 · 每日挑战',
             query: 'from=daily',
-            fallbackText: `${title}，${moves} 步。来《像素搭子》挑战今天的拼图吧！`,
+            fallbackText: `${title}，${moves} 步。来《像素搭子拼图》挑战今天的拼图吧！`,
         });
     }
 
@@ -87,9 +87,9 @@ export class ShareManager {
         return this.platform.share({
             title: o.text,
             imageUrl,
-            desc: '像素搭子',
+            desc: '像素搭子拼图',
             query: `from=${kind}`,
-            fallbackText: `${o.text}\n来《像素搭子》一起拼图吧！`,
+            fallbackText: `${o.text}\n来《像素搭子拼图》一起拼图吧！`,
         });
     }
 }

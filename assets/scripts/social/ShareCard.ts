@@ -89,10 +89,10 @@ export function drawShareCard(ctx: Ctx2D, d: ShareCardData): void {
     ctx.textAlign = 'left';
     ctx.fillStyle = css(P.rose2);
     ctx.font = 'bold 30px sans-serif';
-    ctx.fillText('像素搭子', 26, 34);
+    ctx.fillText('像素搭子拼图', 26, 34);
     ctx.fillStyle = css(P.ink2);
     ctx.font = 'bold 14px sans-serif';
-    ctx.fillText('PIXEL BUDDIES', 156, 36);
+    ctx.fillText('PIXEL BUDDIES', 216, 36);
 
     // 右侧信息
     const rx = 284;

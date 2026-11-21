@@ -193,7 +193,7 @@ export function createDefaultSave(now: number): SaveData {
         challenges: { sent: [], received: [] },
         settings: { music: true, sfx: true, vibration: true },
         tutorial: { puzzleBasics: false },
-        player: { nickname: '像素搭子', avatarId: 0 },
+        player: { nickname: '拼图玩家', avatarId: 0 },
         custom: [],
         consent: { photo: false },
         rewards: {},

@@ -79,14 +79,14 @@ export class HomePage extends BasePage {
         const extra = Math.max(0, free - 220);
         const logoY = top - 70 - extra * 0.12;
         const logo = makeNode('Logo', this.root, W, 120, 0, logoY);
-        const shadow = label(logo, '像素搭子', Theme.font.hero, { bold: true, color: P.rose2, outline: { color: P.rose2, width: 6 } });
+        const shadow = label(logo, '像素搭子拼图', Theme.font.hero, { bold: true, color: P.rose2, outline: { color: P.rose2, width: 6 } });
         shadow.node.setPosition(5, -6);
-        label(logo, '像素搭子', Theme.font.hero, { bold: true, color: P.white, outline: { color: P.ink, width: 6 } });
+        label(logo, '像素搭子拼图', Theme.font.hero, { bold: true, color: P.white, outline: { color: P.ink, width: 6 } });
         const tagline = label(this.root, 'PIXEL BUDDIES · 每张图都是一个小故事', Theme.font.tiny, { color: P.ink2, bold: true });
         tagline.node.setPosition(0, logoY - 62);
         // Logo 两侧小装饰
-        const deco1 = sprite(this.root, gm.textures.icon('heart', P.rose, P.white), 28, 24, -210, logoY + 30);
-        const deco2 = sprite(this.root, gm.textures.icon('sparkle', P.gold, P.white), 28, 28, 215, logoY + 36);
+        const deco1 = sprite(this.root, gm.textures.icon('heart', P.rose, P.white), 28, 24, -262, logoY + 30);
+        const deco2 = sprite(this.root, gm.textures.icon('sparkle', P.gold, P.white), 28, 28, 267, logoY + 36);
         this.animNodes.push(deco1.node, deco2.node);
 
         // ---------- 每日挑战卡片

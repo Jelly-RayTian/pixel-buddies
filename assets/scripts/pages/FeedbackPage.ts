@@ -163,7 +163,7 @@ export class FeedbackPage extends BasePage {
             return;
         }
         const x = this.context();
-        const body = `【像素搭子 ${x.version} · ${x.platform} · ${x.vw}x${x.vh}】${c ? c.label : '反馈'}：${text}`;
+        const body = `【像素搭子拼图 ${x.version} · ${x.platform} · ${x.vw}x${x.vh}】${c ? c.label : '反馈'}：${text}`;
         const ok = await this.gm.platform.setClipboard(body);
         this.sm.toast(ok ? '已复制，可以发给我们了' : '复制失败，请手动选择文字');
     }

@@ -108,9 +108,9 @@ export class ProfilePage extends BasePage {
         const ach = gm.progress.achievementsView();
         const art = gm.collection.latestUnlocked();
         gm.share.shareCardOf('profile', {
-            artId: art ? art.id : 'cat_orange', title: `Lv.${info.level} ${gm.progress.title()}`, subtitle: '像素搭子名片', stars: 0,
+            artId: art ? art.id : 'cat_orange', title: `Lv.${info.level} ${gm.progress.title()}`, subtitle: '拼图名片', stars: 0,
             lines: [`收藏 ${ov.collected}/${ov.total}`, `成就 ${ach.filter((a) => a.unlocked).length}/${ach.length}`], footer: '一起来拼像素画！',
-            text: `我是《像素搭子》Lv.${info.level}「${gm.progress.title()}」，收藏了 ${ov.collected}/${ov.total} 件作品`,
+            text: `我是《像素搭子拼图》Lv.${info.level}「${gm.progress.title()}」，收藏了 ${ov.collected}/${ov.total} 件作品`,
         }).then((r) => this.sm.toast(r.message));
     }
 }

@@ -11,12 +11,12 @@ export const POLICY_META = {
     updatedAt: '2026 年 11 月 16 日',
 };
 
-export const PRIVACY_POLICY = `《像素搭子》隐私政策
+export const PRIVACY_POLICY = `《像素搭子拼图》隐私政策
 
 更新日期：${POLICY_META.updatedAt}
 开发者：${POLICY_META.developer}
 
-我们非常重视你的隐私。本政策说明《像素搭子》（以下简称“本游戏”）如何处理与你有关的信息。
+我们非常重视你的隐私。本政策说明《像素搭子拼图》（以下简称“本游戏”）如何处理与你有关的信息。
 
 一、我们收集哪些信息
 1. 游戏进度：星星、收藏、最佳成绩、每日挑战记录、设置项等，只保存在你设备上的本地存储中，不会上传到我们的服务器。
@@ -49,11 +49,11 @@ export const PRIVACY_POLICY = `《像素搭子》隐私政策
 如对本政策有任何疑问，请联系：${POLICY_META.contact}
 `;
 
-export const USER_AGREEMENT = `《像素搭子》用户协议
+export const USER_AGREEMENT = `《像素搭子拼图》用户协议
 
 更新日期：${POLICY_META.updatedAt}
 
-欢迎使用《像素搭子》。开始游戏即表示你同意本协议。
+欢迎使用《像素搭子拼图》。开始游戏即表示你同意本协议。
 
 一、服务内容
 本游戏提供像素拼图、每日挑战、好友挑战、作品收藏与像素工坊等功能。所有功能目前免费提供，无需登录。
